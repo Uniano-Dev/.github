@@ -25,10 +25,13 @@
 [Apify Store](https://apify.com/uniano/woocommerce-shopify-price-stock-monitor) · live
 
 <img src="assets/hookvigil.png" width="22" height="22" align="top" alt=""> **Hookvigil** — WooCommerce plugin that alerts when a webhook is disabled and lists missed orders  
-[Source on GitHub](https://github.com/Uniano-Dev/hookvigil-for-woocommerce) · in WordPress plugin directory review
+[WordPress.org](https://wordpress.org/plugins/hookvigil-for-woocommerce/) · live · [source on GitHub](https://github.com/Uniano-Dev/hookvigil-for-woocommerce)
 
 <img src="assets/sync-watchdog.png" width="22" height="22" align="top" alt=""> **Driftcheck** — Shopify app that catches supplier stock and price drift before you oversell  
-In Shopify App Store review
+[Shopify App Store](https://apps.shopify.com/sync-watchdog-1) · live
+
+<img src="assets/prop-drawdown-monitor.png" width="22" height="22" align="top" alt=""> **Prop Drawdown Monitor** — Free Sierra Chart study that shows the room left to the daily loss limit and drawdown floor  
+[Download from uniano.dev](https://uniano.dev/en/products/prop-drawdown-monitor/) · live
 
 ### What we build for clients
 
