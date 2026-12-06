@@ -12,7 +12,7 @@
 <img src="assets/uniano-bridge.png" width="22" height="22" align="top" alt=""> **Uniano Bridge** — Chrome extension that connects sellers' Steam inventory to Uniano  
 [Chrome Web Store](https://chromewebstore.google.com/detail/uniano-bridge/laminlfhiikehdfamagkpahoknmjmgcj) · live
 
-<img src="assets/signal-buffer-trader.png" width="22" height="22" align="top" alt=""> **Signal Buffer Trader** — MetaTrader 5 Expert Advisor that trades any indicator's signals by your rules  
+<img src="assets/signal-buffer-trader.png" width="22" height="22" align="top" alt=""> **Signal Buffer Trader** — MetaTrader 5 and 4 Expert Advisor that trades an indicator's BUY and SELL buffers or arrows by your rules  
 [MQL5 Market](https://www.mql5.com/en/market/product/205987) · live
 
 <img src="assets/signal-buffer-inspector.png" width="22" height="22" align="top" alt=""> **Signal Buffer Inspector** — Free MetaTrader 5 utility that finds the indicator buffer behind a signal  
@@ -33,9 +33,12 @@
 <img src="assets/prop-drawdown-monitor.png" width="22" height="22" align="top" alt=""> **Prop Drawdown Monitor** — Free Sierra Chart study that shows the room left to the daily loss limit and drawdown floor  
 [Download from uniano.dev](https://uniano.dev/en/products/prop-drawdown-monitor/) · live
 
+<img src="assets/sierra-prop-account-guard.png" width="22" height="22" align="top" alt=""> **Prop Account Guard for Sierra Chart** — Sierra Chart study that closes the position, cancels orders and locks trading at a prop account limit  
+[Whop](https://whop.com/uniano/prop-account-guard/) · live
+
 ### What we build for clients
 
-- **Trading tools** — MetaTrader 4/5 Expert Advisors and indicators, cTrader cBots, prop-firm risk guards
+- **Trading tools** — MetaTrader 4/5 Expert Advisors and indicators, cTrader cBots, Sierra Chart studies, prop-firm risk guards
 - **E-commerce** — WordPress and WooCommerce plugins, Shopify apps, store integrations
 - **Web apps** — JavaScript and TypeScript, Node.js, React and Next.js, PostgreSQL, REST APIs
 - **Automation** — API integrations, webhooks, n8n, Apify, Telegram bots
