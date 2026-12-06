@@ -15,7 +15,7 @@
 <img src="assets/signal-buffer-trader.png" width="22" height="22" align="top" alt=""> **Signal Buffer Trader** — MetaTrader 5 and 4 Expert Advisor that trades an indicator's BUY and SELL buffers or arrows by your rules  
 [MQL5 Market](https://www.mql5.com/en/market/product/205987) · live
 
-<img src="assets/signal-buffer-inspector.png" width="22" height="22" align="top" alt=""> **Signal Buffer Inspector** — Free MetaTrader 5 utility that finds the indicator buffer behind a signal  
+<img src="assets/signal-buffer-inspector.png" width="22" height="22" align="top" alt=""> **Signal Buffer Inspector** — Free MetaTrader 5 and 4 utility that finds the indicator buffer behind a signal  
 [MQL5 Market](https://www.mql5.com/en/market/product/205982) · live
 
 <img src="assets/prop-account-guard.png" width="22" height="22" align="top" alt=""> **Prop Account Guard** — cTrader cBot that keeps a prop-firm account inside its loss limits  
