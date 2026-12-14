@@ -34,7 +34,7 @@
 [Download from uniano.dev](https://uniano.dev/en/products/prop-drawdown-monitor/) · live
 
 <img src="assets/sierra-prop-account-guard.png" width="22" height="22" align="top" alt=""> **Prop Account Guard for Sierra Chart** — Sierra Chart study that closes the position, cancels orders and locks trading at a prop account limit  
-[Whop](https://whop.com/uniano/prop-account-guard/) · live
+[Whop](https://whop.com/uniano-dev/sierra-prop-account-guard/) · live
 
 ### What we build for clients
 
